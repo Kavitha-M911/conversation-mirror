@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #a5b4fc; border-radius: 8px; }
+
+/* Glassmorphism utility - used on hero sections and floating cards */
+.glass {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+.dark .glass {
+  background: rgba(17, 24, 39, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gradient-bg {
+  background: radial-gradient(circle at 20% 20%, #818cf822, transparent 40%),
+              radial-gradient(circle at 80% 0%, #f59e0b22, transparent 40%),
+              radial-gradient(circle at 50% 100%, #10b98122, transparent 40%);
+}

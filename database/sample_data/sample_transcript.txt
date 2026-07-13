@@ -1,0 +1,7 @@
+Interviewer: So, tell me a little bit about yourself and your background.
+You: Um, yeah, so, I'm currently a second year computer science student, and, like, I've been working on a few full stack projects. I, um, really enjoy building things end to end, you know, from the database to the UI.
+Interviewer: That's great. Can you walk me through a recent project?
+You: Sure, so, um, I built a student performance monitoring system. It basically, like, uses a machine learning model to predict grades, and, um, it has a React frontend and a Node backend. I think, uh, the most challenging part was, um, connecting the Flask ML service to the Node backend.
+Interviewer: How did you handle that challenge?
+You: So I, um, exposed a REST endpoint from Flask that returns predictions as JSON, and then I called it from the Node server using axios. It took a few tries to get the CORS settings right, but eventually it worked.
+Interviewer: Great, thanks for sharing that.
